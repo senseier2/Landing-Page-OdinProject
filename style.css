@@ -1,0 +1,29 @@
+body {
+    font-family: Roboto;
+    width: 1400px;
+    margin: auto;
+}
+.top-top-nav {
+    background-color: #1F2937;
+    color: #F9FAF8; 
+    font-size: 24px;
+    align-items: center;
+    display: flex;
+}
+
+.top-links {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.hero-section {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+}
+
+.section1 img {
+    width: 360px;
+}
